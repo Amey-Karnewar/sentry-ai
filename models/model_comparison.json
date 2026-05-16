@@ -1,0 +1,67 @@
+{
+  "Naive Bayes": {
+    "accuracy": 0.9865,
+    "precision": 0.9653,
+    "recall": 0.9329,
+    "f1_score": 0.9488,
+    "confusion_matrix": [
+      [
+        961,
+        5
+      ],
+      [
+        10,
+        139
+      ]
+    ]
+  },
+  "Logistic Regression": {
+    "accuracy": 0.9892,
+    "precision": 0.966,
+    "recall": 0.953,
+    "f1_score": 0.9595,
+    "confusion_matrix": [
+      [
+        961,
+        5
+      ],
+      [
+        7,
+        142
+      ]
+    ]
+  },
+  "Random Forest": {
+    "accuracy": 0.9821,
+    "precision": 0.985,
+    "recall": 0.8792,
+    "f1_score": 0.9291,
+    "confusion_matrix": [
+      [
+        964,
+        2
+      ],
+      [
+        18,
+        131
+      ]
+    ]
+  },
+  "SVM": {
+    "accuracy": 0.9892,
+    "precision": 0.9724,
+    "recall": 0.9463,
+    "f1_score": 0.9592,
+    "confusion_matrix": [
+      [
+        962,
+        4
+      ],
+      [
+        8,
+        141
+      ]
+    ]
+  },
+  "best_model": "Logistic Regression"
+}
